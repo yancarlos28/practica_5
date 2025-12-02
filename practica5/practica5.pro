@@ -11,18 +11,15 @@ CONFIG += c++17
 SOURCES += \
     caja.cpp \
     main.cpp \
-    mainwindow.cpp \
     obstaculo.cpp \
     particula.cpp
 
 HEADERS += \
     caja.h \
-    mainwindow.h \
     obstaculo.h \
     particula.h
 
-FORMS += \
-    mainwindow.ui
+FORMS +=
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin

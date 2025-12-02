@@ -5,6 +5,7 @@
 #include <fstream>
 #include <string>
 #include "particula.h"
+#include "obstaculo.h"
 
 class Caja {
 public:
@@ -14,6 +15,7 @@ public:
 
     // Lista de partículas dentro de la caja
     std::vector<Particula> particulas;
+    std::vector<Obstaculo> obstaculos;
 
     // Tiempo de simulación actual
     double tiempoActual;
@@ -27,6 +29,8 @@ public:
     // Agregar una partícula a la simulación
     void agregarParticula(const Particula& p);
 
+    void agregarObstaculo(const Obstaculo &o);
+
     // Avanza la simulación un paso de tiempo dt
     void avanzarSimulacion(double dt);
 
@@ -35,6 +39,12 @@ private:
 
     // Registra el estado de todas las partículas en el archivo
     void registrarEstado();
+
+    void manejarColisionesConParedes();
+
+    void manejarColisionesConObstaculos();
+
+    void manejarColisionesEntreParticulas();
 };
 
 
