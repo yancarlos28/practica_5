@@ -5,7 +5,7 @@
 #include <fstream>
 #include <string>
 #include "particula.h"
-#include "obstaculo.h"
+#include "Obstaculo.h"
 
 class Caja {
 public:

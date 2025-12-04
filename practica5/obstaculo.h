@@ -1,7 +1,6 @@
 #ifndef OBSTACULO_H
 #define OBSTACULO_H
 
-#include <vector.h>
 #include <particula.h>
 class Obstaculo
 {

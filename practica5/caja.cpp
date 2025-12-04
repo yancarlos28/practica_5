@@ -1,4 +1,3 @@
-// Caja.cpp
 #include "Caja.h"
 
 Caja::Caja(double ancho_, double alto_, const std::string& nombreArchivo)
